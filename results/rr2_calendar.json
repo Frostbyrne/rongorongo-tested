@@ -1,0 +1,1145 @@
+{
+ "rules": {
+  "C": [
+   3,
+   6,
+   4,
+   4,
+   5,
+   3,
+   5
+  ],
+  "A": [
+   2,
+   6,
+   3,
+   2,
+   5,
+   3,
+   5
+  ]
+ },
+ "calendars": [
+  {
+   "rule": "C",
+   "label": "AUSTR_RAI",
+   "culture": "Raivavae (Austral Is.)",
+   "n": 30,
+   "n_edges": 8,
+   "score": 4,
+   "k": 7,
+   "p": 0.8860569715142429
+  },
+  {
+   "rule": "C",
+   "label": "HAW1a",
+   "culture": "Hawaiian",
+   "n": 30,
+   "n_edges": 7,
+   "score": 5,
+   "k": 7,
+   "p": 0.0769615192403798
+  },
+  {
+   "rule": "C",
+   "label": "HAW1b",
+   "culture": "Hawaiian",
+   "n": 30,
+   "n_edges": 7,
+   "score": 5,
+   "k": 7,
+   "p": 0.08195902048975512
+  },
+  {
+   "rule": "C",
+   "label": "MAO1_OTAKI-POROU",
+   "culture": "Maori (Aotearoa/NZ)",
+   "n": 30,
+   "n_edges": 7,
+   "score": 4,
+   "k": 7,
+   "p": 0.7406296851574213
+  },
+  {
+   "rule": "C",
+   "label": "MAO2_TUHOE",
+   "culture": "Maori (Aotearoa/NZ)",
+   "n": 30,
+   "n_edges": 7,
+   "score": 4,
+   "k": 7,
+   "p": 0.6756621689155422
+  },
+  {
+   "rule": "C",
+   "label": "MAO3",
+   "culture": "Maori (Aotearoa/NZ)",
+   "n": 30,
+   "n_edges": 7,
+   "score": 4,
+   "k": 7,
+   "p": 0.7471264367816092
+  },
+  {
+   "rule": "C",
+   "label": "MAO4_TAKITUMU",
+   "culture": "Maori (Aotearoa/NZ)",
+   "n": 30,
+   "n_edges": 7,
+   "score": 5,
+   "k": 7,
+   "p": 0.09495252373813093
+  },
+  {
+   "rule": "C",
+   "label": "MAO5",
+   "culture": "Maori (Aotearoa/NZ)",
+   "n": 30,
+   "n_edges": 9,
+   "score": 4,
+   "k": 7,
+   "p": 0.975512243878061
+  },
+  {
+   "rule": "C",
+   "label": "MAO6_KAHUNGUNU",
+   "culture": "Maori (Aotearoa/NZ)",
+   "n": 30,
+   "n_edges": 9,
+   "score": 4,
+   "k": 7,
+   "p": 0.9910044977511244
+  },
+  {
+   "rule": "C",
+   "label": "MAO7_TIEKEKAINGA",
+   "culture": "Maori (Aotearoa/NZ)",
+   "n": 29,
+   "n_edges": 5,
+   "score": 3,
+   "k": 7,
+   "p": 0.9020489755122438
+  },
+  {
+   "rule": "C",
+   "label": "MAO8",
+   "culture": "Maori (Aotearoa/NZ)",
+   "n": 30,
+   "n_edges": 9,
+   "score": 5,
+   "k": 7,
+   "p": 0.3638180909545227
+  },
+  {
+   "rule": "C",
+   "label": "MAO_AWA",
+   "culture": "Maori (Aotearoa/NZ)",
+   "n": 30,
+   "n_edges": 6,
+   "score": 4,
+   "k": 7,
+   "p": 0.39930034982508744
+  },
+  {
+   "rule": "C",
+   "label": "MAO_WAI",
+   "culture": "Maori (Aotearoa/NZ)",
+   "n": 30,
+   "n_edges": 7,
+   "score": 3,
+   "k": 7,
+   "p": 1.0
+  },
+  {
+   "rule": "C",
+   "label": "MGV",
+   "culture": "Mangarevan",
+   "n": 30,
+   "n_edges": 6,
+   "score": 4,
+   "k": 7,
+   "p": 0.23238380809595202
+  },
+  {
+   "rule": "C",
+   "label": "MORI",
+   "culture": "Moriori (Chatham Is.)",
+   "n": 31,
+   "n_edges": 9,
+   "score": 4,
+   "k": 7,
+   "p": 0.9870064967516242
+  },
+  {
+   "rule": "C",
+   "label": "MRQ1_S",
+   "culture": "Marquesan",
+   "n": 30,
+   "n_edges": 11,
+   "score": 4,
+   "k": 7,
+   "p": 1.0
+  },
+  {
+   "rule": "C",
+   "label": "MRQ2_S",
+   "culture": "Marquesan",
+   "n": 30,
+   "n_edges": 9,
+   "score": 5,
+   "k": 7,
+   "p": 0.34182908545727136
+  },
+  {
+   "rule": "C",
+   "label": "MRQ3_N",
+   "culture": "Marquesan",
+   "n": 30,
+   "n_edges": 8,
+   "score": 4,
+   "k": 7,
+   "p": 0.8585707146426786
+  },
+  {
+   "rule": "C",
+   "label": "MRQ4",
+   "culture": "Marquesan",
+   "n": 30,
+   "n_edges": 6,
+   "score": 3,
+   "k": 7,
+   "p": 0.9860069965017492
+  },
+  {
+   "rule": "C",
+   "label": "MRQ5",
+   "culture": "Marquesan",
+   "n": 30,
+   "n_edges": 9,
+   "score": 5,
+   "k": 7,
+   "p": 0.3238380809595202
+  },
+  {
+   "rule": "C",
+   "label": "MRQ6_HIVAʔOA",
+   "culture": "Marquesan",
+   "n": 30,
+   "n_edges": 10,
+   "score": 5,
+   "k": 7,
+   "p": 0.5542228885557221
+  },
+  {
+   "rule": "C",
+   "label": "MRQ7_FATUHIVA",
+   "culture": "Marquesan",
+   "n": 30,
+   "n_edges": 12,
+   "score": 6,
+   "k": 7,
+   "p": 0.2368815592203898
+  },
+  {
+   "rule": "C",
+   "label": "MRQ8_UAHUKA",
+   "culture": "Marquesan",
+   "n": 30,
+   "n_edges": 10,
+   "score": 5,
+   "k": 7,
+   "p": 0.5787106446776612
+  },
+  {
+   "rule": "C",
+   "label": "NCOOK_MANI",
+   "culture": "Northern Cook Is.",
+   "n": 30,
+   "n_edges": 9,
+   "score": 6,
+   "k": 7,
+   "p": 0.02848575712143928
+  },
+  {
+   "rule": "C",
+   "label": "NCOOK_RAKA",
+   "culture": "Northern Cook Is.",
+   "n": 30,
+   "n_edges": 9,
+   "score": 5,
+   "k": 7,
+   "p": 0.30184907546226886
+  },
+  {
+   "rule": "C",
+   "label": "NCOOK_TGV",
+   "culture": "Northern Cook Is.",
+   "n": 30,
+   "n_edges": 10,
+   "score": 4,
+   "k": 7,
+   "p": 0.9900049975012494
+  },
+  {
+   "rule": "C",
+   "label": "SCOOK_ATIU",
+   "culture": "Southern Cook Is.",
+   "n": 30,
+   "n_edges": 8,
+   "score": 3,
+   "k": 7,
+   "p": 1.0
+  },
+  {
+   "rule": "C",
+   "label": "SCOOK_MGA",
+   "culture": "Southern Cook Is.",
+   "n": 30,
+   "n_edges": 8,
+   "score": 4,
+   "k": 7,
+   "p": 0.8895552223888056
+  },
+  {
+   "rule": "C",
+   "label": "SCOOK_RARO1",
+   "culture": "Southern Cook Is.",
+   "n": 30,
+   "n_edges": 8,
+   "score": 4,
+   "k": 7,
+   "p": 0.8905547226386806
+  },
+  {
+   "rule": "C",
+   "label": "SCOOK_RARO2",
+   "culture": "Southern Cook Is.",
+   "n": 30,
+   "n_edges": 9,
+   "score": 4,
+   "k": 7,
+   "p": 0.9505247376311844
+  },
+  {
+   "rule": "C",
+   "label": "SCOOK_RARO3",
+   "culture": "Southern Cook Is.",
+   "n": 29,
+   "n_edges": 10,
+   "score": 5,
+   "k": 7,
+   "p": 0.47626186906546725
+  },
+  {
+   "rule": "C",
+   "label": "RPN1",
+   "culture": "Rapanui",
+   "n": 29,
+   "n_edges": 7,
+   "score": 4,
+   "k": 7,
+   "p": 0.7311344327836082
+  },
+  {
+   "rule": "C",
+   "label": "RPN2",
+   "culture": "Rapanui",
+   "n": 30,
+   "n_edges": 7,
+   "score": 4,
+   "k": 7,
+   "p": 0.6776611694152923
+  },
+  {
+   "rule": "C",
+   "label": "RPN3",
+   "culture": "Rapanui",
+   "n": 29,
+   "n_edges": 7,
+   "score": 3,
+   "k": 7,
+   "p": 1.0
+  },
+  {
+   "rule": "C",
+   "label": "RPN4",
+   "culture": "Rapanui",
+   "n": 29,
+   "n_edges": 6,
+   "score": 3,
+   "k": 7,
+   "p": 0.9865067466266867
+  },
+  {
+   "rule": "C",
+   "label": "TAH1",
+   "culture": "Tahitian (Society Is.)",
+   "n": 30,
+   "n_edges": 9,
+   "score": 4,
+   "k": 7,
+   "p": 0.9775112443778111
+  },
+  {
+   "rule": "C",
+   "label": "TAH2_PAPARAA",
+   "culture": "Tahitian (Society Is.)",
+   "n": 30,
+   "n_edges": 9,
+   "score": 4,
+   "k": 7,
+   "p": 0.967016491754123
+  },
+  {
+   "rule": "C",
+   "label": "TAH3_MAIʔAO",
+   "culture": "Tahitian (Society Is.)",
+   "n": 30,
+   "n_edges": 9,
+   "score": 5,
+   "k": 7,
+   "p": 0.31584207896051975
+  },
+  {
+   "rule": "C",
+   "label": "TAH4_MOʔOREA-TAHITI",
+   "culture": "Tahitian (Society Is.)",
+   "n": 30,
+   "n_edges": 10,
+   "score": 4,
+   "k": 7,
+   "p": 0.9995002498750625
+  },
+  {
+   "rule": "C",
+   "label": "TUA1_ANAA",
+   "culture": "Tuamotuan",
+   "n": 29,
+   "n_edges": 9,
+   "score": 4,
+   "k": 7,
+   "p": 0.9730134932533733
+  },
+  {
+   "rule": "C",
+   "label": "TUA2_FAKAHINA",
+   "culture": "Tuamotuan",
+   "n": 30,
+   "n_edges": 9,
+   "score": 4,
+   "k": 7,
+   "p": 0.9645177411294353
+  },
+  {
+   "rule": "C",
+   "label": "TUA3_HAO",
+   "culture": "Tuamotuan",
+   "n": 30,
+   "n_edges": 2,
+   "score": 1,
+   "k": 7,
+   "p": 1.0
+  },
+  {
+   "rule": "C",
+   "label": "TUA4_HAO",
+   "culture": "Tuamotuan",
+   "n": 30,
+   "n_edges": 9,
+   "score": 5,
+   "k": 7,
+   "p": 0.32233883058470764
+  },
+  {
+   "rule": "C",
+   "label": "TUA5_HAO",
+   "culture": "Tuamotuan",
+   "n": 31,
+   "n_edges": 9,
+   "score": 5,
+   "k": 7,
+   "p": 0.280359820089955
+  },
+  {
+   "rule": "C",
+   "label": "TUA6_HAO",
+   "culture": "Tuamotuan",
+   "n": 31,
+   "n_edges": 9,
+   "score": 5,
+   "k": 7,
+   "p": 0.2638680659670165
+  },
+  {
+   "rule": "C",
+   "label": "TUA7_NAPUKA",
+   "culture": "Tuamotuan",
+   "n": 29,
+   "n_edges": 12,
+   "score": 5,
+   "k": 7,
+   "p": 0.9400299850074962
+  },
+  {
+   "rule": "C",
+   "label": "TUA8_MAROKAU",
+   "culture": "Tuamotuan",
+   "n": 30,
+   "n_edges": 8,
+   "score": 4,
+   "k": 7,
+   "p": 0.775112443778111
+  },
+  {
+   "rule": "C",
+   "label": "TUA9_RAROIA",
+   "culture": "Tuamotuan",
+   "n": 30,
+   "n_edges": 9,
+   "score": 4,
+   "k": 7,
+   "p": 0.8915542228885557
+  },
+  {
+   "rule": "A",
+   "label": "AUSTR_RAI",
+   "culture": "Raivavae (Austral Is.)",
+   "n": 30,
+   "n_edges": 8,
+   "score": 4,
+   "k": 7,
+   "p": 0.9005497251374313
+  },
+  {
+   "rule": "A",
+   "label": "HAW1a",
+   "culture": "Hawaiian",
+   "n": 30,
+   "n_edges": 7,
+   "score": 4,
+   "k": 7,
+   "p": 0.670664667666167
+  },
+  {
+   "rule": "A",
+   "label": "HAW1b",
+   "culture": "Hawaiian",
+   "n": 30,
+   "n_edges": 7,
+   "score": 4,
+   "k": 7,
+   "p": 0.672663668165917
+  },
+  {
+   "rule": "A",
+   "label": "MAO1_OTAKI-POROU",
+   "culture": "Maori (Aotearoa/NZ)",
+   "n": 30,
+   "n_edges": 7,
+   "score": 4,
+   "k": 7,
+   "p": 0.728135932033983
+  },
+  {
+   "rule": "A",
+   "label": "MAO2_TUHOE",
+   "culture": "Maori (Aotearoa/NZ)",
+   "n": 30,
+   "n_edges": 7,
+   "score": 3,
+   "k": 7,
+   "p": 1.0
+  },
+  {
+   "rule": "A",
+   "label": "MAO3",
+   "culture": "Maori (Aotearoa/NZ)",
+   "n": 30,
+   "n_edges": 7,
+   "score": 4,
+   "k": 7,
+   "p": 0.7411294352823589
+  },
+  {
+   "rule": "A",
+   "label": "MAO4_TAKITUMU",
+   "culture": "Maori (Aotearoa/NZ)",
+   "n": 30,
+   "n_edges": 7,
+   "score": 4,
+   "k": 7,
+   "p": 0.6611694152923538
+  },
+  {
+   "rule": "A",
+   "label": "MAO5",
+   "culture": "Maori (Aotearoa/NZ)",
+   "n": 30,
+   "n_edges": 9,
+   "score": 4,
+   "k": 7,
+   "p": 0.9690154922538731
+  },
+  {
+   "rule": "A",
+   "label": "MAO6_KAHUNGUNU",
+   "culture": "Maori (Aotearoa/NZ)",
+   "n": 30,
+   "n_edges": 9,
+   "score": 5,
+   "k": 7,
+   "p": 0.37181409295352325
+  },
+  {
+   "rule": "A",
+   "label": "MAO7_TIEKEKAINGA",
+   "culture": "Maori (Aotearoa/NZ)",
+   "n": 29,
+   "n_edges": 5,
+   "score": 3,
+   "k": 7,
+   "p": 0.9045477261369316
+  },
+  {
+   "rule": "A",
+   "label": "MAO8",
+   "culture": "Maori (Aotearoa/NZ)",
+   "n": 30,
+   "n_edges": 9,
+   "score": 5,
+   "k": 7,
+   "p": 0.3633183408295852
+  },
+  {
+   "rule": "A",
+   "label": "MAO_AWA",
+   "culture": "Maori (Aotearoa/NZ)",
+   "n": 30,
+   "n_edges": 6,
+   "score": 4,
+   "k": 7,
+   "p": 0.3953023488255872
+  },
+  {
+   "rule": "A",
+   "label": "MAO_WAI",
+   "culture": "Maori (Aotearoa/NZ)",
+   "n": 30,
+   "n_edges": 7,
+   "score": 4,
+   "k": 7,
+   "p": 0.6656671664167916
+  },
+  {
+   "rule": "A",
+   "label": "MGV",
+   "culture": "Mangarevan",
+   "n": 30,
+   "n_edges": 6,
+   "score": 3,
+   "k": 7,
+   "p": 0.9030484757621189
+  },
+  {
+   "rule": "A",
+   "label": "MORI",
+   "culture": "Moriori (Chatham Is.)",
+   "n": 31,
+   "n_edges": 9,
+   "score": 4,
+   "k": 7,
+   "p": 0.9880059970014993
+  },
+  {
+   "rule": "A",
+   "label": "MRQ1_S",
+   "culture": "Marquesan",
+   "n": 30,
+   "n_edges": 11,
+   "score": 5,
+   "k": 7,
+   "p": 0.7526236881559221
+  },
+  {
+   "rule": "A",
+   "label": "MRQ2_S",
+   "culture": "Marquesan",
+   "n": 30,
+   "n_edges": 9,
+   "score": 5,
+   "k": 7,
+   "p": 0.3538230884557721
+  },
+  {
+   "rule": "A",
+   "label": "MRQ3_N",
+   "culture": "Marquesan",
+   "n": 30,
+   "n_edges": 8,
+   "score": 4,
+   "k": 7,
+   "p": 0.8690654672663668
+  },
+  {
+   "rule": "A",
+   "label": "MRQ4",
+   "culture": "Marquesan",
+   "n": 30,
+   "n_edges": 6,
+   "score": 4,
+   "k": 7,
+   "p": 0.3328335832083958
+  },
+  {
+   "rule": "A",
+   "label": "MRQ5",
+   "culture": "Marquesan",
+   "n": 30,
+   "n_edges": 9,
+   "score": 5,
+   "k": 7,
+   "p": 0.3408295852073963
+  },
+  {
+   "rule": "A",
+   "label": "MRQ6_HIVAʔOA",
+   "culture": "Marquesan",
+   "n": 30,
+   "n_edges": 10,
+   "score": 5,
+   "k": 7,
+   "p": 0.55872063968016
+  },
+  {
+   "rule": "A",
+   "label": "MRQ7_FATUHIVA",
+   "culture": "Marquesan",
+   "n": 30,
+   "n_edges": 12,
+   "score": 5,
+   "k": 7,
+   "p": 0.936031984007996
+  },
+  {
+   "rule": "A",
+   "label": "MRQ8_UAHUKA",
+   "culture": "Marquesan",
+   "n": 30,
+   "n_edges": 10,
+   "score": 5,
+   "k": 7,
+   "p": 0.5577211394302849
+  },
+  {
+   "rule": "A",
+   "label": "NCOOK_MANI",
+   "culture": "Northern Cook Is.",
+   "n": 30,
+   "n_edges": 9,
+   "score": 4,
+   "k": 7,
+   "p": 0.9775112443778111
+  },
+  {
+   "rule": "A",
+   "label": "NCOOK_RAKA",
+   "culture": "Northern Cook Is.",
+   "n": 30,
+   "n_edges": 9,
+   "score": 5,
+   "k": 7,
+   "p": 0.29985007496251875
+  },
+  {
+   "rule": "A",
+   "label": "NCOOK_TGV",
+   "culture": "Northern Cook Is.",
+   "n": 30,
+   "n_edges": 10,
+   "score": 5,
+   "k": 7,
+   "p": 0.49775112443778113
+  },
+  {
+   "rule": "A",
+   "label": "SCOOK_ATIU",
+   "culture": "Southern Cook Is.",
+   "n": 30,
+   "n_edges": 8,
+   "score": 4,
+   "k": 7,
+   "p": 0.823088455772114
+  },
+  {
+   "rule": "A",
+   "label": "SCOOK_MGA",
+   "culture": "Southern Cook Is.",
+   "n": 30,
+   "n_edges": 8,
+   "score": 4,
+   "k": 7,
+   "p": 0.8980509745127436
+  },
+  {
+   "rule": "A",
+   "label": "SCOOK_RARO1",
+   "culture": "Southern Cook Is.",
+   "n": 30,
+   "n_edges": 8,
+   "score": 4,
+   "k": 7,
+   "p": 0.9000499750124937
+  },
+  {
+   "rule": "A",
+   "label": "SCOOK_RARO2",
+   "culture": "Southern Cook Is.",
+   "n": 30,
+   "n_edges": 9,
+   "score": 4,
+   "k": 7,
+   "p": 0.9560219890054973
+  },
+  {
+   "rule": "A",
+   "label": "SCOOK_RARO3",
+   "culture": "Southern Cook Is.",
+   "n": 29,
+   "n_edges": 10,
+   "score": 5,
+   "k": 7,
+   "p": 0.4617691154422789
+  },
+  {
+   "rule": "A",
+   "label": "RPN1",
+   "culture": "Rapanui",
+   "n": 29,
+   "n_edges": 7,
+   "score": 4,
+   "k": 7,
+   "p": 0.7266366816591704
+  },
+  {
+   "rule": "A",
+   "label": "RPN2",
+   "culture": "Rapanui",
+   "n": 30,
+   "n_edges": 7,
+   "score": 4,
+   "k": 7,
+   "p": 0.6561719140429785
+  },
+  {
+   "rule": "A",
+   "label": "RPN3",
+   "culture": "Rapanui",
+   "n": 29,
+   "n_edges": 7,
+   "score": 4,
+   "k": 7,
+   "p": 0.7156421789105447
+  },
+  {
+   "rule": "A",
+   "label": "RPN4",
+   "culture": "Rapanui",
+   "n": 29,
+   "n_edges": 6,
+   "score": 3,
+   "k": 7,
+   "p": 0.984007996001999
+  },
+  {
+   "rule": "A",
+   "label": "TAH1",
+   "culture": "Tahitian (Society Is.)",
+   "n": 30,
+   "n_edges": 9,
+   "score": 5,
+   "k": 7,
+   "p": 0.34782608695652173
+  },
+  {
+   "rule": "A",
+   "label": "TAH2_PAPARAA",
+   "culture": "Tahitian (Society Is.)",
+   "n": 30,
+   "n_edges": 9,
+   "score": 5,
+   "k": 7,
+   "p": 0.3428285857071464
+  },
+  {
+   "rule": "A",
+   "label": "TAH3_MAIʔAO",
+   "culture": "Tahitian (Society Is.)",
+   "n": 30,
+   "n_edges": 9,
+   "score": 5,
+   "k": 7,
+   "p": 0.31134432783608196
+  },
+  {
+   "rule": "A",
+   "label": "TAH4_MOʔOREA-TAHITI",
+   "culture": "Tahitian (Society Is.)",
+   "n": 30,
+   "n_edges": 10,
+   "score": 5,
+   "k": 7,
+   "p": 0.5487256371814093
+  },
+  {
+   "rule": "A",
+   "label": "TUA1_ANAA",
+   "culture": "Tuamotuan",
+   "n": 29,
+   "n_edges": 9,
+   "score": 5,
+   "k": 7,
+   "p": 0.36481759120439783
+  },
+  {
+   "rule": "A",
+   "label": "TUA2_FAKAHINA",
+   "culture": "Tuamotuan",
+   "n": 30,
+   "n_edges": 9,
+   "score": 5,
+   "k": 7,
+   "p": 0.31784107946026985
+  },
+  {
+   "rule": "A",
+   "label": "TUA3_HAO",
+   "culture": "Tuamotuan",
+   "n": 30,
+   "n_edges": 2,
+   "score": 2,
+   "k": 7,
+   "p": 0.8235882058970515
+  },
+  {
+   "rule": "A",
+   "label": "TUA4_HAO",
+   "culture": "Tuamotuan",
+   "n": 30,
+   "n_edges": 9,
+   "score": 5,
+   "k": 7,
+   "p": 0.3268365817091454
+  },
+  {
+   "rule": "A",
+   "label": "TUA5_HAO",
+   "culture": "Tuamotuan",
+   "n": 31,
+   "n_edges": 9,
+   "score": 6,
+   "k": 7,
+   "p": 0.02048975512243878
+  },
+  {
+   "rule": "A",
+   "label": "TUA6_HAO",
+   "culture": "Tuamotuan",
+   "n": 31,
+   "n_edges": 9,
+   "score": 5,
+   "k": 7,
+   "p": 0.27436281859070466
+  },
+  {
+   "rule": "A",
+   "label": "TUA7_NAPUKA",
+   "culture": "Tuamotuan",
+   "n": 29,
+   "n_edges": 12,
+   "score": 5,
+   "k": 7,
+   "p": 0.9440279860069966
+  },
+  {
+   "rule": "A",
+   "label": "TUA8_MAROKAU",
+   "culture": "Tuamotuan",
+   "n": 30,
+   "n_edges": 8,
+   "score": 4,
+   "k": 7,
+   "p": 0.7841079460269865
+  },
+  {
+   "rule": "A",
+   "label": "TUA9_RAROIA",
+   "culture": "Tuamotuan",
+   "n": 30,
+   "n_edges": 9,
+   "score": 4,
+   "k": 7,
+   "p": 0.8865567216391804
+  }
+ ],
+ "summary": {
+  "C": {
+   "rapanui": [
+    [
+     "RPN2",
+     4,
+     7,
+     0.678,
+     20
+    ],
+    [
+     "RPN1",
+     4,
+     7,
+     0.731,
+     21
+    ],
+    [
+     "RPN4",
+     3,
+     6,
+     0.987,
+     39
+    ],
+    [
+     "RPN3",
+     3,
+     7,
+     1.0,
+     47
+    ]
+   ],
+   "rapanui_mean_rank": 31.75,
+   "n_lists": 48,
+   "p_rapanui_better_than_panel": 0.8594570271486426,
+   "best_fitting_lists": [
+    [
+     "NCOOK_MANI",
+     6,
+     9,
+     0.028
+    ],
+    [
+     "HAW1a",
+     5,
+     7,
+     0.077
+    ],
+    [
+     "HAW1b",
+     5,
+     7,
+     0.082
+    ],
+    [
+     "MAO4_TAKITUMU",
+     5,
+     7,
+     0.095
+    ],
+    [
+     "MGV",
+     4,
+     6,
+     0.232
+    ],
+    [
+     "MRQ7_FATUHIVA",
+     6,
+     12,
+     0.237
+    ]
+   ],
+   "lists_with_p_below_0.05": 1
+  },
+  "A": {
+   "rapanui": [
+    [
+     "RPN2",
+     4,
+     7,
+     0.656,
+     21
+    ],
+    [
+     "RPN3",
+     4,
+     7,
+     0.716,
+     26
+    ],
+    [
+     "RPN1",
+     4,
+     7,
+     0.727,
+     27
+    ],
+    [
+     "RPN4",
+     3,
+     6,
+     0.984,
+     46
+    ]
+   ],
+   "rapanui_mean_rank": 30.0,
+   "n_lists": 48,
+   "p_rapanui_better_than_panel": 0.7862106894655267,
+   "best_fitting_lists": [
+    [
+     "TUA5_HAO",
+     6,
+     9,
+     0.02
+    ],
+    [
+     "TUA6_HAO",
+     5,
+     9,
+     0.274
+    ],
+    [
+     "NCOOK_RAKA",
+     5,
+     9,
+     0.3
+    ],
+    [
+     "TAH3_MAIʔAO",
+     5,
+     9,
+     0.311
+    ],
+    [
+     "TUA2_FAKAHINA",
+     5,
+     9,
+     0.318
+    ],
+    [
+     "TUA4_HAO",
+     5,
+     9,
+     0.327
+    ]
+   ],
+   "lists_with_p_below_0.05": 1
+  }
+ },
+ "planted_control": {
+  "0": {
+   "mean_rank_other_rapanui_lists": 5.35
+  },
+  "2": {
+   "mean_rank_other_rapanui_lists": 22.6
+  },
+  "4": {
+   "mean_rank_other_rapanui_lists": 23.716666666666665
+  }
+ }
+}

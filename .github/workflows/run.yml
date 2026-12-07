@@ -1,0 +1,16 @@
+name: rr-experiments
+on: workflow_dispatch
+concurrency: {group: rr, cancel-in-progress: true}
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: sh src/fetch_corpus.sh
+      - run: R=100 python -I src/rr1_parallels.py > results/rr1.log
+      - run: NMC=50000 python -I src/rr2_calendar.py > results/rr2.log && PLANTED=1 python -I src/rr2_calendar.py >> results/rr2.log
+      - uses: actions/upload-artifact@v4
+        with: {name: results, path: results/}
