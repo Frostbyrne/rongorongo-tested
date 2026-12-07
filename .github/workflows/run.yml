@@ -14,3 +14,4 @@ jobs:
       - run: NMC=50000 python -I src/rr2_calendar.py > results/rr2.log && PLANTED=1 python -I src/rr2_calendar.py >> results/rr2.log
       - uses: actions/upload-artifact@v4
         with: {name: results, path: results/}
+
