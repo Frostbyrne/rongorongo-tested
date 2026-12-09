@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Rongorongo under statistical controls: is the Mamari lunar calendar specifically Rapanui? A 48-calendar calibration, with planted controls"
+authors:
+  - name: "Frostbyrne"
+version: "1.0.1"
+date-released: "2026-12-09"
+repository-code: "https://github.com/Frostbyrne/rongorongo-tested"
