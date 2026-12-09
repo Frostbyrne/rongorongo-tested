@@ -1,5 +1,7 @@
 # Rongorongo, tested: is the Mamari "lunar calendar" specifically Rapanui?
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25011786.svg)](https://doi.org/10.5281/zenodo.25011786)
+
 Rongorongo, the script of Rapa Nui (Easter Island), is undeciphered. The one passage most scholars think they
 understand is the "lunar calendar" on tablet Mamari, lines Ca6–Ca9 (Guy 1990; Horley 2011): crescent glyphs
 arranged in runs between repeated marker groups. rochal/rongorongo (2026, section 21) rebuilt the structure from the
